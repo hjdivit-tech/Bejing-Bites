@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beijing Bites | Fine Chinese Dining</title>
+    <meta name="description"
+        content="Experience the finest Chinese dining in Bengaluru. Traditional flavors meet modern elegance at Beijing Bites.">
+
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ════════════════════════════════
+     SPLASH SCREEN
+════════════════════════════════ -->
+    <div id="splash">
+        <div class="glow"></div>
+        <div class="grid-bg"></div>
+        <div class="corner tl"></div>
+        <div class="corner tr"></div>
+        <div class="corner bl"></div>
+        <div class="corner br"></div>
+
+        <div class="stage">
+            <div class="line-top"></div>
+            <p class="eyebrow">Fine Chinese Dining · Hassan</p>
+            <p class="chinese">北 京 小 吃</p>
+            <h1 class="splash-title">Beijing<br><em>Bites</em></h1>
+            <p class="tagline">Imperial flavour. Quiet precision. A table worth keeping.</p>
+            <div class="line-bottom"></div>
+            <div class="enter-wrap">
+                <button class="enter-btn" id="enterBtn">Enter</button>
+            </div>
+        </div>
+
+        <p class="splash-address">M G RoadHassan &nbsp;·&nbsp; +91 80 4567 8900</p>
+    </div>
+
+    <!-- ════════════════════════════════
+     MAIN SITE
+════════════════════════════════ -->
+    <div id="site">
+
+        <!-- NAV -->
+        <nav id="main-nav">
+            <a href="#hero" class="nav-logo">北京 Beijing Bites</a>
+            <ul class="nav-links">
+                <li><a href="#story">Story</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#reservation">Reserve</a></li>
+            </ul>
+        </nav>
+
+        <!-- HERO -->
+        <section id="hero">
+            <svg class="deco" style="top:8%;left:6%;width:120px;" viewBox="0 0 120 120">
+                <polygon points="60,10 110,90 10,90" fill="none" stroke="#C9A84C" stroke-width="1" />
+                <polygon points="60,30 92,78 28,78" fill="none" stroke="#C9A84C" stroke-width=".5" />
+            </svg>
+            <svg class="deco" style="bottom:14%;right:7%;width:90px;animation-delay:-3s;" viewBox="0 0 90 90">
+                <rect x="10" y="10" width="70" height="70" fill="none" stroke="#C9A84C" stroke-width="1"
+                    transform="rotate(45 45 45)" />
+                <rect x="22" y="22" width="46" height="46" fill="none" stroke="#C9A84C" stroke-width=".5"
+                    transform="rotate(45 45 45)" />
+            </svg>
+            <svg class="deco" style="top:20%;right:12%;width:60px;animation-delay:-1.5s;" viewBox="0 0 60 60">
+                <circle cx="30" cy="30" r="25" fill="none" stroke="#C9A84C" stroke-width="1" />
+                <circle cx="30" cy="30" r="15" fill="none" stroke="#C9A84C" stroke-width=".5" />
+                <circle cx="30" cy="30" r="4" fill="#C9A84C" />
+            </svg>
+
+            <p class="hero-eyebrow">Established in Beijing · Est. 2008</p>
+            <h1 class="hero-title">Beijing<br><em>Bites</em></h1>
+            <p class="hero-sub">Where centuries of imperial flavour meet the quiet precision of a modern table.</p>
+            <div class="hero-ctas">
+                <a href="#reservation" class="btn btn-primary">Reserve a Table</a>
+                <a href="#menu" class="btn btn-outline">Explore the Menu</a>
+            </div>
+            <div class="hero-line">
+                <span>Scroll</span>
+                <div class="scroll-track">
+                    <div class="scroll-thumb"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STORY -->
+        <section id="story">
+            <div class="story-visual reveal-left">
+                <div class="story-visual-inner">
+                    <svg class="lantern-body" viewBox="0 0 180 260" fill="none">
+                        <line x1="90" y1="0" x2="90" y2="28" stroke="#C9A84C" stroke-width="2" />
+                        <rect x="72" y="28" width="36" height="8" rx="2" fill="#C9A84C" opacity=".8" />
+                        <ellipse cx="90" cy="50" rx="40" ry="14" fill="#C9A84C" opacity=".6" />
+                        <rect x="52" y="50" width="76" height="140" rx="38" fill="#C0392B" opacity=".75" />
+                        <line x1="70" y1="50" x2="70" y2="190" stroke="#C9A84C" stroke-width="1" opacity=".4" />
+                        <line x1="90" y1="50" x2="90" y2="190" stroke="#C9A84C" stroke-width="1" opacity=".4" />
+                        <line x1="110" y1="50" x2="110" y2="190" stroke="#C9A84C" stroke-width="1" opacity=".4" />
+                        <ellipse cx="90" cy="190" rx="40" ry="14" fill="#C9A84C" opacity=".6" />
+                        <rect x="72" y="198" width="36" height="8" rx="2" fill="#C9A84C" opacity=".8" />
+                        <line x1="82" y1="206" x2="78" y2="240" stroke="#C9A84C" stroke-width="1.5" opacity=".6" />
+                        <line x1="90" y1="206" x2="90" y2="244" stroke="#C9A84C" stroke-width="1.5" opacity=".6" />
+                        <line x1="98" y1="206" x2="102" y2="240" stroke="#C9A84C" stroke-width="1.5" opacity=".6" />
+                        <circle cx="78" cy="242" r="3" fill="#C9A84C" opacity=".6" />
+                        <circle cx="90" cy="246" r="3" fill="#C9A84C" opacity=".6" />
+                        <circle cx="102" cy="242" r="3" fill="#C9A84C" opacity=".6" />
+                        <text x="90" y="135" text-anchor="middle" font-size="42" fill="#C9A84C" opacity=".45"
+                            font-family="serif">福</text>
+                    </svg>
+                </div>
+            </div>
+            <div class="story-body">
+                <div class="reveal">
+                    <p class="section-eyebrow">Our Story</p>
+                    <h2 class="section-title">A Labour of<br><em>Flavour & Memory</em></h2>
+                </div>
+                <p class="reveal delay-1">Beijing Bites was born from a single belief — that the soul of Chinese cuisine
+                    lives not in novelty, but in restraint. Our recipes trace back to the hutongs of old Beijing, passed
+                    from hand to hand through generations before finding their home here.</p>
+                <p class="reveal delay-2">Every dish is a quiet negotiation between tradition and the finest seasonal
+                    produce. We do not rush the Peking duck; we do not compromise on the broth. We simply cook — with
+                    patience, with pride, with Beijing in our bones.</p>
+                <div class="story-stat reveal delay-3">
+                    <div class="story-stat-item"><span>16+</span><span>Years of craft</span></div>
+                    <div class="story-stat-item"><span>140</span><span>Seats available</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MENU -->
+        <section id="menu">
+            <div class="menu-header">
+                <div class="divider reveal">
+                    <div class="divider-line"></div>
+                    <div class="divider-mark"></div>
+                    <div class="divider-line"></div>
+                </div>
+                <p class="section-eyebrow reveal" style="margin-top:2rem;">Signature Selections</p>
+                <h2 class="section-title reveal">The Art of<br><em>Imperial Dining</em></h2>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-card reveal delay-1">
+                    <span class="menu-card-num">01</span>
+                    <p class="menu-tag">Centrepiece</p>
+                    <h3 class="menu-card-title">Peking Roast Duck</h3>
+                    <p class="menu-card-desc">Whole-bird, 48-hour cured, lacquered in maltose and roasted over lychee
+                        wood. Carved table-side. Served with scallion, hoisin, and hand-rolled pancakes.</p>
+                    <p class="menu-card-price">₹3,800 · Serves two</p>
+                </div>
+                <div class="menu-card reveal delay-2">
+                    <span class="menu-card-num">02</span>
+                    <p class="menu-tag">Small Plates</p>
+                    <h3 class="menu-card-title">Chrysanthemum Dumplings</h3>
+                    <p class="menu-card-desc">Hand-folded har gow skin, filled with Sichuan-spiced crab and watercress.
+                        Steamed to translucence. Finished with black vinegar reduction and ginger oil.</p>
+                    <p class="menu-card-price">₹980</p>
+                </div>
+                <div class="menu-card reveal delay-3">
+                    <span class="menu-card-num">03</span>
+                    <p class="menu-tag">Broth</p>
+                    <h3 class="menu-card-title">Eight Treasure Soup</h3>
+                    <p class="menu-card-desc">A 12-hour bone broth with silken tofu, dried longan, lotus root, goji, and
+                        thin-sliced wagyu. Poured dramatically at the table from a porcelain ewer.</p>
+                    <p class="menu-card-price">₹1,200</p>
+                </div>
+                <div class="menu-card reveal delay-4">
+                    <span class="menu-card-num">04</span>
+                    <p class="menu-tag">Dessert</p>
+                    <h3 class="menu-card-title">Snow Skin Mochi</h3>
+                    <p class="menu-card-desc">Glutinous rice skin, season's mango and red bean, lychee sorbet quenelle,
+                        toasted sesame tuile. A final bow from the kitchen — light, cold, precise.</p>
+                    <p class="menu-card-price">₹620</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section id="experience" style="padding:0;">
+            <div class="exp-left">
+                <p class="section-eyebrow reveal">The Atmosphere</p>
+                <h2 class="section-title reveal">More Than<br><em>a Meal</em></h2>
+                <ul class="exp-list">
+                    <li class="reveal delay-1">Private dining rooms for up to 20 guests — adorned with Ming dynasty
+                        ceramics and hand-painted silk panels.</li>
+                    <li class="reveal delay-2">Live guqin performances every Friday and Saturday evening, beginning at 7
+                        PM.</li>
+                    <li class="reveal delay-3">A curated selection of Pu-erh teas, aged Baijiu, and natural wines from
+                        Yunnan and Ningxia.</li>
+                    <li class="reveal delay-4">Complimentary tea ceremony for guests on the chef's tasting menu.</li>
+                </ul>
+            </div>
+            <div class="exp-right">
+                <div class="exp-pattern"></div>
+                <div class="exp-quote reveal">
+                    <blockquote>"A restaurant that whispers rather than shouts — and in that silence, says everything."
+                    </blockquote>
+                    <cite>— The Times of India, Fine Dining Review 2024</cite>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESERVATION -->
+        <section id="reservation">
+            <div class="reservation-inner">
+                <div class="divider reveal" style="margin-bottom:2.5rem;">
+                    <div class="divider-line"></div>
+                    <div class="divider-mark"></div>
+                    <div class="divider-line"></div>
+                </div>
+                <p class="section-eyebrow reveal">Join Us</p>
+                <h2 class="section-title reveal">Secure Your<br><em>Table</em></h2>
+                <p class="reveal">Reservations are recommended. Walk-ins welcome subject to availability.<br>For private
+                    dining enquiries, call us directly.</p>
+                <div class="reservation-form reveal">
+                    <input type="text" placeholder="Full Name" />
+                    <input type="email" placeholder="Email Address" />
+                    <input type="tel" placeholder="Phone Number" />
+                    <select aria-label="Number of Guests">
+                        <option value="" disabled selected>Number of Guests</option>
+                        <option>1 Guest</option>
+                        <option>2 Guests</option>
+                        <option>3 Guests</option>
+                        <option>4 Guests</option>
+                        <option>5 Guests</option>
+                        <option>6+ Guests (private dining)</option>
+                    </select>
+                    <input type="date" class="form-full" aria-label="Reservation Date" />
+                </div>
+                <a href="#" class="btn btn-primary reveal"
+                    style="width:100%;justify-content:center;font-size:.82rem;">Request Reservation</a>
+                <p class="reveal" style="margin-top:1.4rem;font-size:.78rem;color:var(--muted);">+91 80 4567 8900
+                    &nbsp;·&nbsp; hello@beijingbites.in &nbsp;·&nbsp; Indiranagar, Bengaluru</p>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <span class="footer-logo">北京 Beijing Bites</span>
+            <ul class="footer-links">
+                <li><a href="#story">Story</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#reservation">Reserve</a></li>
+            </ul>
+            <span class="footer-copy">© 2025 Beijing Bites. All rights reserved.</span>
+        </footer>
+
+    </div><!-- /#site -->
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
